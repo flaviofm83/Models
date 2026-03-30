@@ -10,6 +10,7 @@ app.set('views', './app/views');//alteração do diretório da pasta views
 consign()
 .include('app/routes')
 .then('config/dbconnection.js')
+.then('app/models')
 .into(app);
 
 
